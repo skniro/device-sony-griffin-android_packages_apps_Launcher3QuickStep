@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings version="1">
+    <groups type="app-tray">
+        <group>
+            <setting key="sorting-order">free</setting>
+            <groups type="activities">
+                <group>
+                    <setting key="name">com.android.dialer.main.impl.MainActivity</setting>
+                    <setting key="package-name">com.sonymobile.android.dialer</setting>
+                </group>
+                <group>
+                    <setting key="name">.extensions.GoogleDialtactsActivity</setting>
+                    <setting key="package-name">com.google.android.dialer</setting>
+                </group>
+                <group>
+                    <setting key="name">com.android.contacts.activities.PeopleActivity</setting>
+                    <setting key="package-name">com.google.android.contacts</setting>
+                </group>
+                <group>
+                    <setting key="name">.ui.ConversationListActivity</setting>
+                    <setting key="package-name">com.google.android.apps.messaging</setting>
+                </group>
+                <group>
+                    <setting key="name">com.android.calendar.AllInOneActivity</setting>
+                    <setting key="package-name">com.google.android.calendar</setting>
+                </group>
+                <group>
+                    <setting key="name">jp.co.sony.mc.camera.CameraActivity</setting>
+                    <setting key="package-name">jp.co.sony.mc.cameraapp</setting>
+                </group>
+                <group>
+                    <setting key="name">com.sonymobile.extmonitorapp.MonitorProActivity</setting>
+                    <setting key="package-name">com.sonymobile.extmonitorapp</setting>
+                </group>
+                <group>
+                    <setting key="name">.common.MainActivity</setting>
+                    <setting key="package-name">com.sonymobile.gameenhancer</setting>
+                </group>
+                <group>
+                    <setting key="name">.ui.WelcomeActivity</setting>
+                    <setting key="package-name">jp.co.sony.mc.musicpro</setting>
+                </group>
+                <group>
+                    <setting key="name">.MusicActivity</setting>
+                    <setting key="package-name">com.sonyericsson.music</setting>
+                </group>
+                <group>
+                    <setting key="name">com.sony.songpal.mdr.vim.activity.MdrMainActivity</setting>
+                    <setting key="package-name">com.sony.songpal.mdr</setting>
+                </group>
+                <group>
+                    <setting key="name">.activity.TopActivity</setting>
+                    <setting key="package-name">com.scee.psxandroid</setting>
+                </group>
+                <group>
+                    <setting key="name">com.android.calculator2.Calculator</setting>
+                    <setting key="package-name">com.google.android.calculator</setting>
+                </group>
+                <group>
+                    <setting key="name">com.android.deskclock.DeskClock</setting>
+                    <setting key="package-name">com.google.android.deskclock</setting>
+                </group>
+                <group>
+                    <setting key="name">.Settings</setting>
+                    <setting key="package-name">com.android.settings</setting>
+                </group>
+                <group>
+                    <setting key="name">.InAppSupportLauncher</setting>
+                    <setting key="package-name">com.sonymobile.support</setting>
+                </group>
+                <group>
+                    <setting key="name">com.google.android.apps.nbu.files.home.HomeActivity</setting>
+                    <setting key="package-name">com.google.android.apps.nbu.files</setting>
+                </group>
+                <group>
+                    <setting key="name">com.google.android.apps.chrome.Main</setting>
+                    <setting key="package-name">com.android.chrome</setting>
+                </group>
+                <group>
+                    <setting key="name">.app.honeycomb.Shell$HomeActivity</setting>
+                    <setting key="package-name">com.google.android.youtube</setting>
+                </group>
+                <group>
+                    <setting key="name">com.google.android.maps.MapsActivity</setting>
+                    <setting key="package-name">com.google.android.apps.maps</setting>
+                </group>
+                <group>
+                    <setting key="name">.home.HomeActivity</setting>
+                    <setting key="package-name">com.google.android.apps.photos</setting>
+                </group>
+                <group>
+                    <setting key="name">.AssetBrowserActivity</setting>
+                    <setting key="package-name">com.android.vending</setting>
+                </group>
+                <group>
+                    <setting key="name">com.android.campaigninstaller.MainActivity</setting>
+                    <setting key="package-name">com.android.tidal.campaigninstaller</setting>
+                </group>
+                <group>
+                    <setting key="name">.QtiTelephonySettingsActivity</setting>
+                    <setting key="package-name">com.qti.telephonysettings</setting>
+                </group>
+                <group>
+                    <setting key="name">jp.co.sony.ips.portalapp.welcome.WelcomeActivity</setting>
+                    <setting key="package-name">jp.co.sony.ips.portalapp</setting>
+                </group>
+                <group>
+                    <setting key="name">com.sony.nfx.app.sfrc.npam.InitialActivity</setting>
+                    <setting key="package-name">com.sony.nfx.app.sfrc</setting>
+                </group>
+                <group>
+                    <setting key="name">com.google.android.apps.docs.app.NewMainProxyActivity</setting>
+                    <setting key="package-name">com.google.android.apps.docs.editors.docs</setting>
+                </group>
+                <group>
+                    <setting key="name">com.google.android.apps.docs.app.NewMainProxyActivity</setting>
+                    <setting key="package-name">com.google.android.apps.docs.editors.sheets</setting>
+                </group>
+                <group>
+                    <setting key="name">com.google.android.apps.docs.app.NewMainProxyActivity</setting>
+                    <setting key="package-name">com.google.android.apps.docs.editors.slides</setting>
+                </group>
+                <group>
+                    <setting key="name">.startup.HomeActivity</setting>
+                    <setting key="package-name">com.booking</setting>
+                </group>
+                <group>
+                    <setting key="name">.VideoEditorActivity</setting>
+                    <setting key="package-name">jp.co.sony.mc.videoeditor</setting>
+                </group>
+            </groups>
+            <groups type="folders">
+                <group>
+                    <setting key="name">Google</setting>
+                    <setting key="id">apptray_google</setting>
+                    <setting key="position">24</setting>
+                </group>
+                <groups type="activities">
+                    <group>
+                        <setting key="name">.SearchActivity</setting>
+                        <setting key="package-name">com.google.android.googlequicksearchbox</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">.ConversationListActivityGmail</setting>
+                        <setting key="package-name">com.google.android.gm</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">.app.NewMainProxyActivity</setting>
+                        <setting key="package-name">com.google.android.apps.docs</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">com.google.android.apps.youtube.music.activities.MusicActivity</setting>
+                        <setting key="package-name">com.google.android.apps.youtube.music</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">com.google.android.videos.GoogleTvEntryPoint</setting>
+                        <setting key="package-name">com.google.android.videos</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">com.google.android.apps.tachyon.MainActivity</setting>
+                        <setting key="package-name">com.google.android.apps.tachyon</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">com.google.commerce.tapandpay.android.cardlist.CardListActivity</setting>
+                        <setting key="package-name">com.google.android.apps.walletnfcrel</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">com.google.commerce.tapandpay.android.wallet.WalletActivity</setting>
+                        <setting key="package-name">com.google.android.apps.walletnfcrel</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">com.google.nbu.paisa.flutter.gpay.app.LauncherActivity</setting>
+                        <setting key="package-name">com.google.android.apps.nbu.paisa.user</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">com.google.android.apps.subscriptions.red.LauncherActivity</setting>
+                        <setting key="package-name">com.google.android.apps.subscriptions.red</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">com.google.android.apps.chromecast.app.DiscoveryActivity</setting>
+                        <setting key="package-name">com.google.android.apps.chromecast.app</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">.activities.MainActivity</setting>
+                        <setting key="package-name">com.google.android.apps.adm</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">.LauncherActivity</setting>
+                        <setting key="package-name">com.google.android.apps.safetyhub</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                    <group>
+                        <setting key="name">com.fitbit.FirstActivity</setting>
+                        <setting key="package-name">com.fitbit.FitbitMobile</setting>
+                        <setting key="folder">apptray_google</setting>
+                    </group>
+                </groups>
+            </groups>
+        </group>
+    </groups>
+</settings>

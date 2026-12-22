@@ -1,0 +1,28 @@
+.class public interface abstract Lcom/android/compose/animation/scene/MutableSceneTransitionLayoutStateImpl$UiDelegate;
+.super Ljava/lang/Object;
+.source "SceneTransitionLayoutState.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/compose/animation/scene/MutableSceneTransitionLayoutStateImpl;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "UiDelegate"
+.end annotation
+
+
+# virtual methods
+.method public abstract getCoroutineScope()Lkotlinx/coroutines/CoroutineScope;
+.end method
+
+.method public abstract getMotionScheme()Landroidx/compose/material3/MotionScheme;
+.end method
+
+.method public abstract getTransitions()Lcom/android/compose/animation/scene/SceneTransitions;
+.end method
+
+.method public abstract getViewRootImpl()Landroid/view/ViewRootImpl;
+.end method

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="config_enableMoveNavBars">true</bool>
+    <bool name="config_enableTaskSnapshotPreloading">true</bool>
+    <bool name="config_largeHeap">false</bool>
+    <bool name="config_materialPreferenceIconSpaceReserved">false</bool>
+    <bool name="config_widgetPickerSupportsBlurTokens">true</bool>
+    <bool name="desktop_form_factor">false</bool>
+    <bool name="enableExtensionAppFunctionService">false</bool>
+    <bool name="enablePlatformAppFunctionService">true</bool>
+    <bool name="floating_rotation_button_position_left">true</bool>
+    <bool name="grid_option_canBeDefault_6x4">false</bool>
+    <bool name="grid_option_canBeDefault_7x4">false</bool>
+    <bool name="grid_option_canBeDefault_7x5">true</bool>
+    <bool name="home_settings_allow_divider">false</bool>
+    <bool name="home_settings_icon_space_reserved">false</bool>
+    <bool name="reduce_workspace_blur_usage">false</bool>
+</resources>

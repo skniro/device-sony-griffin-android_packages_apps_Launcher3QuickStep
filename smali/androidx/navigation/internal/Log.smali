@@ -1,0 +1,31 @@
+.class public abstract Landroidx/navigation/internal/Log;
+.super Ljava/lang/Object;
+.source "Log.android.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/navigation/internal/Log$Companion;
+    }
+.end annotation
+
+
+# static fields
+.field public static final Companion:Landroidx/navigation/internal/Log$Companion;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Landroidx/navigation/internal/Log$Companion;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Landroidx/navigation/internal/Log$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    sput-object v0, Landroidx/navigation/internal/Log;->Companion:Landroidx/navigation/internal/Log$Companion;
+
+    return-void
+.end method

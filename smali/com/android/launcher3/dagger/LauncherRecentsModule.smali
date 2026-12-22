@@ -1,0 +1,27 @@
+.class public interface abstract Lcom/android/launcher3/dagger/LauncherRecentsModule;
+.super Ljava/lang/Object;
+.source "LauncherRecentsModule.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/android/launcher3/dagger/LauncherRecentsModule$Companion;
+    }
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lcom/android/launcher3/dagger/LauncherRecentsModule$Companion;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Lcom/android/launcher3/dagger/LauncherRecentsModule$Companion;->$$INSTANCE:Lcom/android/launcher3/dagger/LauncherRecentsModule$Companion;
+
+    sput-object v0, Lcom/android/launcher3/dagger/LauncherRecentsModule;->Companion:Lcom/android/launcher3/dagger/LauncherRecentsModule$Companion;
+
+    return-void
+.end method

@@ -1,0 +1,88 @@
+.class public final Landroidx/compose/material3/ScrimKt$Scrim$dismissModifier$1$1;
+.super Ljava/lang/Object;
+.source "Scrim.kt"
+
+# interfaces
+.implements Landroidx/compose/ui/input/pointer/PointerInputEventHandler;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/compose/material3/ScrimKt;->Scrim-yrwZFoE(Ljava/lang/String;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;JLandroidx/compose/runtime/Composer;II)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic $onClick:Lkotlin/jvm/functions/Function0;
+
+
+# direct methods
+.method public static $r8$lambda$KiL57MHV4VER0QST1oX4ZnMjcPo(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/geometry/Offset;)Lkotlin/Unit;
+    .locals 0
+
+    .line 61
+    invoke-interface {p0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p0
+.end method
+
+.method public constructor <init>(Lkotlin/jvm/functions/Function0;)V
+    .locals 0
+
+    iput-object p1, p0, Landroidx/compose/material3/ScrimKt$Scrim$dismissModifier$1$1;->$onClick:Lkotlin/jvm/functions/Function0;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Landroidx/compose/ui/input/pointer/PointerInputScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 8
+
+    .line 61
+    iget-object p0, p0, Landroidx/compose/material3/ScrimKt$Scrim$dismissModifier$1$1;->$onClick:Lkotlin/jvm/functions/Function0;
+
+    new-instance v4, Landroidx/compose/material3/ScrimKt$Scrim$dismissModifier$1$1$$ExternalSyntheticLambda0;
+
+    invoke-direct {v4, p0}, Landroidx/compose/material3/ScrimKt$Scrim$dismissModifier$1$1$$ExternalSyntheticLambda0;-><init>(Lkotlin/jvm/functions/Function0;)V
+
+    const/4 v6, 0x7
+
+    const/4 v7, 0x0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    move-object v0, p1
+
+    move-object v5, p2
+
+    invoke-static/range {v0 .. v7}, Landroidx/compose/foundation/gestures/TapGestureDetectorKt;->detectTapGestures$default(Landroidx/compose/ui/input/pointer/PointerInputScope;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt__IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p0, p1, :cond_0
+
+    return-object p0
+
+    :cond_0
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p0
+.end method

@@ -1,0 +1,37 @@
+.class public final Lcom/google/protobuf/ByteString$ArraysByteArrayCopier;
+.super Ljava/lang/Object;
+.source "ByteString.java"
+
+# interfaces
+.implements Lcom/google/protobuf/ByteString$ByteArrayCopier;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/protobuf/ByteString;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "ArraysByteArrayCopier"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 105
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/google/protobuf/ByteString$1;)V
+    .locals 0
+
+    .line 105
+    invoke-direct {p0}, Lcom/google/protobuf/ByteString$ArraysByteArrayCopier;-><init>()V
+
+    return-void
+.end method

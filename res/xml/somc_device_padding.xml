@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-paddings xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <device-padding launcher:maxEmptySpace="14.0dip">
+        <workspaceTopPadding launcher:b="14.0dip" />
+        <workspaceBottomPadding />
+        <hotseatBottomPadding />
+    </device-padding>
+    <device-padding launcher:maxEmptySpace="13.5dip">
+        <workspaceTopPadding launcher:a="1.0" />
+        <workspaceBottomPadding />
+        <hotseatBottomPadding />
+    </device-padding>
+</device-paddings>

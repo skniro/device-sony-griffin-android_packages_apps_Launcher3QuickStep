@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings version="1">
+    <groups type="replace-url_shortcut_icon">
+        <group>
+            <setting key="name">ソニーの本屋</setting>
+            <setting key="icon-package-name">com.sonymobile.launcher.auto_generated_rro_product__</setting>
+            <setting key="icon-resource-name">com.sonymobile.launcher.auto_generated_rro_product__:mipmap/reader</setting>
+        </group>
+        <group>
+            <setting key="name">Xperiaガイド</setting>
+            <setting key="icon-package-name">com.sonymobile.launcher.auto_generated_rro_product__</setting>
+            <setting key="icon-resource-name">com.sonymobile.launcher.auto_generated_rro_product__:mipmap/guide</setting>
+        </group>
+        <group>
+            <setting key="name">Xperiaカバー</setting>
+            <setting key="icon-package-name">com.sonymobile.launcher.auto_generated_rro_product__</setting>
+            <setting key="icon-resource-name">com.sonymobile.launcher.auto_generated_rro_product__:mipmap/cover</setting>
+        </group>
+    </groups>
+</settings>
